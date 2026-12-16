@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MagazinForms", "MagazinForms.csproj", "{CAA1D862-B328-61A6-313A-5DB71EB4C358}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CAA1D862-B328-61A6-313A-5DB71EB4C358}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CAA1D862-B328-61A6-313A-5DB71EB4C358}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CAA1D862-B328-61A6-313A-5DB71EB4C358}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CAA1D862-B328-61A6-313A-5DB71EB4C358}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {39C18A2E-B25E-4ED7-A443-7C2A87C5625C}
+	EndGlobalSection
+EndGlobal
